@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gorapada Bera</title>
+<style>
+body { margin: 0; background: #fdfcf8; }
+#bera {
+  --ink: #182e42;
+  --blue: #1d507d;
+  box-sizing: border-box;
+  margin: auto;
+  max-width: 1224px;
+  padding: 36px clamp(18px, 2.5vw, 32px) 48px;
+  background: #fdfcf8;
+  color: #302f2b;
+  font: 18px/1.52 Georgia, "Times New Roman", serif;
+}
+#bera :is(h1,h2,p,ol,li,a) { font: inherit; letter-spacing: inherit; color: inherit; margin: 0; }
+#bera a:any-link { color: inherit; text-decoration: none; }
+#bera li > a:first-child, #bera .paper-title, #bera .contact a, #bera .profiles a, #bera a.person, #bera a.university, #bera a.topic { color: var(--blue); }
+#bera a:is(:hover,:focus-visible) { color: var(--blue); text-decoration: underline; text-underline-offset: .17em; }
+#bera a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+#bera header { text-align: center; margin-bottom: 24px; }
+#bera h1, #bera h2 { color: var(--ink); }
+#bera h1 { font-size: clamp(28px, 3vw, 34px); line-height: 1.2; margin-bottom: 0; }
+#bera .contact { margin-bottom: 10px; }
+#bera .profiles { margin-top: 1.4em; }
+#bera strong { color: var(--ink); font-weight: 500; -webkit-text-stroke: .018em currentColor; }
+#bera .bio { margin: 0 auto 14px; text-wrap: pretty; }
+#bera .interests { text-wrap: pretty; }
+#bera h2 { margin: 25px 0 6px; border-top: 1px solid #b5a383; padding-top: 14px; font-size: 25px; letter-spacing: .015em; }
+#bera ol { padding: 0 0 0 1.65em; list-style: decimal outside; font-size: clamp(16px, 1.48vw, 18px); }
+#bera li { display: list-item; padding: 10px 0 10px .35em; text-wrap: pretty; }
+#bera li::marker { color: #776342; font-variant-numeric: tabular-nums; }
+#bera sup, #bera sub { font-size: .72em; line-height: 0; }
+@media (max-width: 999px) {
+  #bera { font-size: 17px; padding-top: 26px; }
+  #bera ol { font-size: 17px; }
+  #bera li { text-wrap: balance; }
+}
+@media (max-width: 540px) {
+  #bera header { margin-bottom: 20px; }
+  #bera ol { padding-left: 1.25em; }
+  #bera li { text-wrap: pretty; }
+}
+@media print {
+  body, #bera { background: white; }
+  #bera, #bera ol, #bera .contact { padding: 0; font-size: 11pt; }
+  #bera ol { padding-left: 1.65em; }
+  #bera li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main id="bera"><header>
+<h1>Gorapada Bera</h1>
+</header>
+<p>I am a Research Fellow at <a class="university" href="https://www.homepages.ucl.ac.uk/~ucahoan/geometry.html">University College London</a>, mentored by <a class="person" href="https://www.homepages.ucl.ac.uk/~ucahoan/">Aleksander Doan</a>.</p>
+
+<p class="bio">Previously, I was a <a href="https://www.math.stonybrook.edu/cards/beragorapada.html">Research Assistant Professor</a> at the <a class="university" href="https://scgp.stonybrook.edu/">Simons Center for Geometry and Physics</a> (2023–2026), mentored by <a class="person" href="https://scgp.stonybrook.edu/people/faculty/bios/simon-donaldson">Simon Donaldson</a>. I received my <a href="https://doi.org/10.18452/27537">Ph.D.</a> in 2023 from <a class="university" href="https://www.mathematik.hu-berlin.de/">Humboldt-Universität zu Berlin</a> under the supervision of <a class="person" href="https://walpu.ski/Research/">Thomas Walpuski</a>, supported by the <a href="https://sites.duke.edu/scshgap/">Simons Collaboration on Special Holonomy in Geometry, Analysis, and Physics</a>, after beginning my Ph.D. studies at <a class="university" href="https://math.msu.edu/">Michigan State University</a>.</p>
+<p class="contact"><strong>Email:</strong> <a href="mailto:g.bera@ucl.ac.uk">g.bera@ucl.ac.uk</a></p>
+<p class="interests"><strong>Research interests:</strong> <a href="https://en.wikipedia.org/wiki/Differential_geometry">Differential geometry</a> and <a href="https://en.wikipedia.org/wiki/Geometric_analysis">geometric analysis</a>, specifically on <a class="topic" href="https://en.wikipedia.org/wiki/Holonomy#The_Berger_classification">special holonomy</a>, <a class="topic" href="https://en.wikipedia.org/wiki/Calibrated_geometry">calibrated geometry</a> and <a class="topic" href="https://en.wikipedia.org/wiki/Gauge_theory_%28mathematics%29">gauge theory</a>.</p>
+
+<h2>Publications:</h2>
+<ol reversed>
+  <li><a href="https://arxiv.org/pdf/2503.01392">Dirac operators twisted by ramified Euclidean line bundles</a> (joint with <a class="person" href="https://walpu.ski/Research/">Thomas Walpuski</a>) to appear in <i><a href="https://www.degruyterbrill.com/journal/key/crll/html#aheadOfPublication">J. Reine Angew. Math.</a></i></li>
+
+  <li><a href="https://arxiv.org/pdf/2408.01522">Remarks on Sp(1)-Seiberg-Witten equations over 3-manifolds</a> to appear in <i><a href="https://intlpress.com/journals/journalList?p=4&amp;id=1804416324302073857">Mathematical Research Letters</a></i></li>
+
+  <li><a href="https://arxiv.org/pdf/2508.01899">Deformations of asymptotically cylindrical associative submanifolds</a> in <i><a href="https://doi.org/10.1093/qmath/haag033">Quarterly Journal of Mathematics</a></i> (2026)</li>
+
+  <li><a href="https://arxiv.org/pdf/2310.01741.pdf">Deformations and desingularizations of conically singular associative submanifolds</a> in <i><a href="https://msp.org/gt/2026/30-4/p03.xhtml">Geometry and Topology</a></i> 30.4 (2026)</li>
+
+  <li><a href="https://arxiv.org/pdf/2209.00156.pdf">Associative submanifolds in twisted connected sum <i>G</i><sub>2</sub>-manifolds</a> in <i><a href="https://doi.org/10.1093/imrn/rnag070">Int. Math. Res. Not.</a></i> .8 (2026)</li>
+
+  <li><a href="https://arxiv.org/pdf/2412.19219">Uniqueness in the local Donaldson-Scaduto conjecture</a> (joint with <a class="person" href="https://sites.google.com/stonybrook.edu/sesfahani/home?authuser=0">Saman H. Esfahani</a> and <a class="person" href="https://sites.google.com/view/yanglimaths">Yang Li</a>) in <i><a href="https://doi.org/10.1093/imrn/rnaf245">Int. Math. Res. Not.</a></i> .16 (2025)</li>
+
+  <li><span class="paper-title"><a href="https://arxiv.org/pdf/2401.00100">Growth of spinors in the generalized Seiberg-Witten equations on</a> <b>R</b><sup>4</sup> <a href="https://drive.google.com/file/d/1whXpcYhHtQ63wNIxXJ7cXpRyse-8Exn5/preview">and</a> <b>R</b><sup>3</sup></span> in <i><a href="https://doi.org/10.1016/j.geomphys.2025.105606">Journal of Geometry and Physics</a></i> 217 (2025)</li>
+</ol>
+<p class="profiles"><a href="https://arxiv.org/search/?query=Bera%2C+Gorapada&amp;searchtype=all&amp;source=header">@arxiv</a></p>
+</main>
+</body>
+</html>
